@@ -51,3 +51,5 @@ The must have dependenices :
 
 * If installed both then
    `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_EIGEN=ON -D WITH_TBB=ON`          
+
+* Finally execute `make install` to successfully build and install the OpenCV library on your Fedora machine.
