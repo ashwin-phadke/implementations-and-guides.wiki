@@ -16,4 +16,6 @@ To do so execute
 <pre><code> cmake .</code></pre>
  followed by 
 <pre><code> make </code></pre>
- on the terminal. The execution will run successfully if there are no errors
+ on the terminal. The execution will run successfully and create binaries if there are no errors.
+
+* To execute your compiled program enter `./program_name`
