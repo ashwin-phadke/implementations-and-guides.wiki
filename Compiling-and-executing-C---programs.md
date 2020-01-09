@@ -13,7 +13,7 @@
 
 * Now we can generate the executable so as to run the program. 
 To do so execute 
-<pre><code> `cmake .`</code></pre>
+<pre><code> cmake .</code></pre>
  followed by 
-<pre><code> `make` </code></pre>
+<pre><code> make </code></pre>
  on the terminal. The execution will run successfully if there are no errors
