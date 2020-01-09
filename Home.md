@@ -35,16 +35,19 @@ The must have dependenices :
 * Similarly for optimized mathematical operations install `dnf install eigen3-devel` and pass -D WITH_EIGEN=ON as earlier.
 
 * Create a folder named build wherein you'll configure and build the library to later install by doing 
-
-`mkdir build`
-`cd build`
+    `mkdir build`
+    `cd build`
 
 
 * Installing OpenCV - OpenCV is typically installed using CMake as(explanation from the documentation) - Installation has to be configured with CMake. It specifies which modules are to be installed, installation path, which additional libraries to be used, whether documentation and examples to be compiled etc. Below command is normally used for configuration (executed from build folder). 
 
 * To configure build parameters using CMake you will pass the following command for minimal installation in release mode `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ..`
-         * If you have installed the threading building blocks then you pass `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_TBB=ON`
 
-          * If you have installed the eigne library then do `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_EIGEN=ON`  .
+* If you have installed the threading building blocks then you pass
+   `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_TBB=ON`
 
-          * If installed both then `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_EIGEN=ON -D WITH_TBB=ON`          
+* If you have installed the eigen library then do 
+  `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_EIGEN=ON`  .
+
+* If installed both then
+   `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local .. -D WITH_EIGEN=ON -D WITH_TBB=ON`          
