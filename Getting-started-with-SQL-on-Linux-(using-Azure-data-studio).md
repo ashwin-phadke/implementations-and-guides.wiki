@@ -1,0 +1,1 @@
+Here is a guide to getting started with SQL Server and Azure Data Studio on Linux
