@@ -1,1 +1,3 @@
-Here is a guide to getting started with SQL Server and Azure Data Studio on Linux
+Here is a guide to getting started with SQL Server and Azure Data Studio on Linux.
+
+When I was starting on in my career , databases always meant the MySQL and PHP way to implement anything. However even though MySQL is really a gem SQL Server and it's functionality gives you the full enterprise like experience and ease to implement into your code and especially the activity manager aka activity monitor which I fell for immediately.
