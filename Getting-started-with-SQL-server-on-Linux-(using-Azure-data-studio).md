@@ -12,6 +12,7 @@ My Machine configuration is as follows(for reference) :
 * Dual boot 
    * Fedora 31
    * Windows 10
+* Python 2.7 and 3.5 with pip package manager.
 
 To successfully install SQL server and start using it follow the following steps carefully:
 
