@@ -36,3 +36,6 @@ This will install all the primary requirements for SQL server.
 5.  This will fully install SQL server on your machine. Installation doesn't take much time as most of the stuff is already done in Step 4 and step 5 includes configurations and settings that are needed to be installed in order to run the server.
 
 6. Run `systemctl status mssql-server` to check whether the service is running or not. You can also use the standard `start` and `stop` for `systemctl` to change the service state.
+
+
+So far we have installed SQL server but we also need to be able to access it, you can use `pyodbc` for all your python needs , also UnixODBC to connect via python program and/or command line. For that you will need some command line tools which you can learn to install here following steps by clicking [here](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-red-hat?view=sql-server-ver15#tools) : 
