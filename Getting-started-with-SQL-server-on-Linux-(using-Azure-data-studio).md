@@ -41,8 +41,8 @@ This will install all the primary requirements for SQL server.
 So far we have installed SQL server but we also need to be able to access it, you can use `pyodbc` for all your python needs , also UnixODBC to connect via python program and/or command line. For that you will need some command line tools which you can learn to install here following steps by clicking [here](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-red-hat?view=sql-server-ver15#tools) .
 The reason for not including here is :
 
-1. It is already included on the link like the above steps too.
-2. The focus here is SQL Server + Azure Data Studio 
+   * It is already included on the link like the above steps too.
+   * The focus here is SQL Server + Azure Data Studio 
 
 
 7.  To install Azure Data studio in a very simple way click [here for version 1.15.1](https://azuredatastudiobuilds.blob.core.windows.net/releases/1.15.1/azuredatastudio-linux-1.15.1.rpm)
