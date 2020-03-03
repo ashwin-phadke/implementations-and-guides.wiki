@@ -13,3 +13,26 @@ My Machine configuration is as follows(for reference) :
    * Fedora 31
    * Windows 10
 
+To successfully install SQL server and start using it follow the following steps carefully:
+
+1.  Update your system : Run `sudo dnf update` followed with `sudo dnf upgrade` 
+   to have the most recent updates to your Fedora machine.
+   If you are using Debian/Ubuntu you can simply do `sudo apt-get update` and `sudo apt-get upgrade`            respectively.     
+
+2. Download SQL configuration file from Red Hat repository : 
+   
+`sudo curl -o /etc/yum.repos.d/mssql-server.repo https://packages.microsoft.com/config/rhel/8/mssql-server-2019.repo`
+
+3. To Install the SQL server run : 
+
+`sudo yum install -y mssql-server`
+
+This will install all the primary requirements for SQL server.
+
+4. Now to configure your SQL server installation you need to run the following command in order to complete the installation. The configuration step includes various options to add/remove add-ons to your SQL server installation and also to choose your edition.
+
+`sudo /opt/mssql/bin/mssql-conf setup`
+
+5.  This will fully install SQL server on your machine. Installation doesn't take much time as most of the stuff is already done in Step 4 and step 5 includes configurations and settings that are needed to be installed in order to run the server.
+
+6. Run `systemctl status mssql-server` to check whether the service is running or not. You can also use the standard `start` and `stop` for `systemctl` to change the service state.
