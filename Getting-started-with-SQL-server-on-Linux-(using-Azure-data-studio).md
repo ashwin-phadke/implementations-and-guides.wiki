@@ -38,4 +38,8 @@ This will install all the primary requirements for SQL server.
 6. Run `systemctl status mssql-server` to check whether the service is running or not. You can also use the standard `start` and `stop` for `systemctl` to change the service state.
 
 
-So far we have installed SQL server but we also need to be able to access it, you can use `pyodbc` for all your python needs , also UnixODBC to connect via python program and/or command line. For that you will need some command line tools which you can learn to install here following steps by clicking [here](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-red-hat?view=sql-server-ver15#tools) : 
+So far we have installed SQL server but we also need to be able to access it, you can use `pyodbc` for all your python needs , also UnixODBC to connect via python program and/or command line. For that you will need some command line tools which you can learn to install here following steps by clicking [here](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-red-hat?view=sql-server-ver15#tools) .
+The reason for not including here is :
+
+1. It is already included on the link like the above steps too.
+2. The focus here is SQL Server + Azure Data Studio 
