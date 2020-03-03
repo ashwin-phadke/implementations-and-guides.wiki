@@ -43,3 +43,13 @@ The reason for not including here is :
 
 1. It is already included on the link like the above steps too.
 2. The focus here is SQL Server + Azure Data Studio 
+
+
+7.  To install Azure Data studio in a very simple way click [here for version 1.15.1](https://azuredatastudiobuilds.blob.core.windows.net/releases/1.15.1/azuredatastudio-linux-1.15.1.rpm)
+
+8. After the successful installation it will show up in your app directory.
+
+9.  Simply start using command `azuredatastudio` in terminal or by clicking Azure data studio in apps and connect with the username and password that you had configured in step 4. Default username is `SA`
+
+You have now successfully managed to install SQL Server using Azure Data Studio on Linux(Fedora).
+
