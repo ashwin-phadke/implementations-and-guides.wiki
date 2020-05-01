@@ -19,3 +19,5 @@ We are going to see a binary classifcation example.
 We know that such evalutaion metrics shows the models ability to correctly predict or seperate the classes.
 We will be also discussing f1-score here which is also important to learn along with confusion matrix.
 
+![Matrix](https://github.com/ashwin-phadke/implementations-and-guides/blob/master/wiki_contents/confmatrix.jpg "Matrix Image")
+
