@@ -44,3 +44,22 @@ Here the most important task of defining the type of your layers is done.
 Let's look at some of these layers and their functions one by one. 
 Once you are ready with your network or at least have an idea of how many layers you would like to write for a standard result you can proceed to now defining them. What Sequential essentially does it groups a linear stack of layers.
 Once you have done that now you are ready to construct your own layer objects.
+
+
+After declaring above you can either do 
+
+```
+model = tf.keras.models.Sequential()
+
+model.add(tf.keras.layers.Dense(8, input_dim=16))
+```
+
+OR
+
+```
+model = tf.keras.Sequentail([ tf.keras.layers.Dense(8, input_dim=18)])
+```
+
+Both these methods will help you achieve your goal of writing your own layers.
+
+
