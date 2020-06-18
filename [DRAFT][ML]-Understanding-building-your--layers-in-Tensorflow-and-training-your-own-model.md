@@ -16,3 +16,29 @@ According to the TensorFlow documentation
 
 Which is pretty much True in the sense that these layers can be written like calling functions with arguments. Here in the `tf.keras.layers` package the `layers` that we want to define are treated as objects. So to construct a simple layer by yourself all you need is to construct the layer object and you are pretty much good to go.
 
+Some widely used layers include 
+1. Conv1D
+2. Conv2D
+3. AvgPool1D
+4. Dense
+5. Flatten
+6. LSTMCell
+
+and many [more](https://www.tensorflow.org/api_docs/python/tf/keras/layers#classes_2).
+To start defining your own layers is no hidden secret and can be easily achieved by doing (we will be looking at Sequential layers here)
+
+```
+tf.keras.models.Sequntial()
+
+or
+
+tf.compat.v1.keras.Sequential 
+
+or
+
+tf.compat.v1.keras.models.Sequential
+```
+Here the most important task of defining the type of your layers is done.
+Let's look at some of these layers and their functions one by one. 
+Once you are ready with your network or atleast have an idea of how many layers you would like to write for a standard result you can proceed to now defining them. What Sequential essentially does it groups a linear stack of layers.
+
