@@ -28,17 +28,19 @@ and many [more](https://www.tensorflow.org/api_docs/python/tf/keras/layers#class
 To start defining your own layers is no hidden secret and can be easily achieved by doing (we will be looking at Sequential layers here)
 
 ```
-tf.keras.models.Sequntial()
+model = tf.keras.models.Sequntial()
 
 or
 
-tf.compat.v1.keras.Sequential 
+
+model = tf.compat.v1.keras.Sequential()
 
 or
 
-tf.compat.v1.keras.models.Sequential
+
+model = tf.compat.v1.keras.models.Sequential()
 ```
 Here the most important task of defining the type of your layers is done.
 Let's look at some of these layers and their functions one by one. 
-Once you are ready with your network or atleast have an idea of how many layers you would like to write for a standard result you can proceed to now defining them. What Sequential essentially does it groups a linear stack of layers.
-
+Once you are ready with your network or at least have an idea of how many layers you would like to write for a standard result you can proceed to now defining them. What Sequential essentially does it groups a linear stack of layers.
+Once you have done that now you are ready to construct your own layer objects.
