@@ -65,10 +65,7 @@ Both these methods will help you achieve your goal of writing your own layers. T
 
 ```python
 model = tf.keras.models.Sequential([
-  # Generate 64 filters of size 3X3
-  # Relu activation means negative values go away 
-  # Input shape on the input, 1 is using single byte for color as images are grayscale
-  # Take a look at input shape and output shape , no batch_size so None - (batch_size, height, width, depth)
+  
   tf.keras.layers.Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),
 
   # Max pooling as we will take maximum value which is a 2X2 poll so every 4 pixels go to 1
@@ -102,6 +99,13 @@ We have already seen in brief about Sequential(), let's now dive into the layers
       - the filter size as 64 , which creates 64 filters to convolve over the input.
       - the size of the kernel which is defined as (3, 3).
       - activation is set to as `relu`, what ReLU activation in brief means that the output values from this activation function are positives as all values in the left of the number line are counted as `0`.
-      - the input_shape as defined above here is an grey scale image with size 28 X 28 pixels hence (28, 28, 1)
+      - the input_shape as defined above here is an grey scale image with size 28 X 28 pixels hence (28, 28, 1). Input shape can be defined as `(batch_size, rows, cols, channels)` to understand order and meaning of the parameters.
       - other arguments which can be added are `strides`, `padding`, `use_bias` and many more based on the requirements.
+
+- The second layer `tf.keras.layers.MaxPooling2D(2, 2),` is a maxpooling layer for which more infor can be found [here](https://www.tensorflow.org/api_docs/python/tf/keras/layers/MaxPool2D).
+   - This layers creates a max pooling operation for 2D spatial data.
+   - MaxPooling is used to downsample the data or the input to it by taking the maximum value from the window defined by `pool_size` which here is (2, 2).
+   - The window is shifted by strides which are values by which we define by how many pixels our window moves ahead through the input representations.
+   - If padding is defined as `same` the output shape becomes `output shape = input_shape / strides` and `output shape = (input_shape - pool_size + 1) / strides)` when padding size is defined as `valid`.
+   - This returnsD tensor representing maximum pooled values.  
 
