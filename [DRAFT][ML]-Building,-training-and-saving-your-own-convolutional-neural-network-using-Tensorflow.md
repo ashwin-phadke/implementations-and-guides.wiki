@@ -95,7 +95,7 @@ We have already seen in brief about Sequential(), let's now dive into the layers
 - In the first layer `Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),` refers to class [Conv2D](https://www.tensorflow.org/api_docs/python/tf/keras/layers/Conv2D). 
    - This layers creates a conv kernel to convolve with input to produce tensors. 
    - Activation function needs to be defined here and also if this layer is being used as the first layer in this model as shown in this example it is important to include `input_shape` as in `input_shape = (128, 128, 3)` for an image that is 128 X 128 pixel wide with three channels mainly RGB or use 1if it is a grey scale image.
-   - Arguments here include 
+   - Arguments here include :
       - the filter size as 64 , which creates 64 filters to convolve over the input.
       - the size of the kernel which is defined as (3, 3).
       - activation is set to as `relu`, what ReLU activation in brief means that the output values from this activation function are positives as all values in the left of the number line are counted as `0`.
@@ -104,8 +104,9 @@ We have already seen in brief about Sequential(), let's now dive into the layers
 
 - The second layer `tf.keras.layers.MaxPooling2D(2, 2),` is a maxpooling layer for which more infor can be found [here](https://www.tensorflow.org/api_docs/python/tf/keras/layers/MaxPool2D).
    - This layers creates a max pooling operation for 2D spatial data.
-   - MaxPooling is used to downsample the data or the input to it by taking the maximum value from the window defined by `pool_size` which here is (2, 2).
-   - The window is shifted by strides which are values by which we define by how many pixels our window moves ahead through the input representations.
-   - If padding is defined as `same` the output shape becomes `output shape = input_shape / strides` and `output shape = (input_shape - pool_size + 1) / strides)` when padding size is defined as `valid`.
-   - This returnsD tensor representing maximum pooled values.  
+   - Arguments here include : 
+      - MaxPooling is used to downsample the data or the input to it by taking the maximum value from the window defined by `pool_size` which here is (2, 2).
+      - The window is shifted by strides which are values by which we define by how many pixels our window moves ahead through the input representations.
+      - If padding is defined as `same` the output shape becomes `output shape = input_shape / strides` and `output shape = (input_shape - pool_size + 1) / strides)` when padding size is defined as `valid`.
+      - This returns 4D tensor representing maximum pooled values.  
 
