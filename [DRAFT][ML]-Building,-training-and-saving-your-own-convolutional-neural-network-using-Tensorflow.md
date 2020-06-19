@@ -110,3 +110,11 @@ We have already seen in brief about Sequential(), let's now dive into the layers
       - If padding is defined as `same` the output shape becomes `output shape = input_shape / strides` and `output shape = (input_shape - pool_size + 1) / strides)` when padding size is defined as `valid`.
       - This returns 4D tensor representing maximum pooled values.  
 
+- The third layer `tf.keras.layers.Flatten()` which is a layer in between the convolutional layer and a fully connected layer.
+   - As evident from the name it flattens the input into a 1D vector that can be fed to a fully connected classifier layer.
+   - The main argument here `data_format` as when `inputs are shaped (batch,) without a channel dimension, then flattening adds an extra channel dimension and output shapes are (batch, 1)` - TFDocs.
+      In this case the input is 28X28X3 with 64 filter which makes the output of the Flatten layer to `64X28X28 = 50176` as a 1D vector instead of multi-dimension as in previous layers.
+
+- The fourth layer `  tf.keras.layers.Dense(10, activation='softmax')` adds a single layer to your network which is densely or fully connected.
+   - Each neuron declared here is connected to or recieves input from all neurons from previous layers hence the name as densely connected.
+   - Dense implements the operation: output = activation(dot(input, kernel) + bias) where activation is the element-wise activation function passed as the activation argument, kernel is a weights matrix created by the layer, and bias is a bias vector created by the layer (only applicable if use_bias is True). - TFDocs
