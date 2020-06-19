@@ -27,7 +27,7 @@ Some widely used layers include
 and many [more](https://www.tensorflow.org/api_docs/python/tf/keras/layers#classes_2).
 To start defining your own layers is no hidden secret and can be easily achieved by doing (we will be looking at Sequential layers here)
 
-```
+```python
 model = tf.keras.models.Sequntial()
 
 or
@@ -48,7 +48,7 @@ Once you have done that now you are ready to construct your own layer objects.
 
 After declaring above you can either do 
 
-```
+```python
 model = tf.keras.models.Sequential()
 
 model.add(tf.keras.layers.Dense(8, input_dim=16))
@@ -56,10 +56,43 @@ model.add(tf.keras.layers.Dense(8, input_dim=16))
 
 OR
 
-```
+```python
 model = tf.keras.Sequentail([ tf.keras.layers.Dense(8, input_dim=18)])
 ```
 
-Both these methods will help you achieve your goal of writing your own layers.
+Both these methods will help you achieve your goal of writing your own layers. To begin with let's build our own complete network and understand each parameters.
 
 
+```python
+model = tf.keras.models.Sequential([
+  # Generate 64 filters of size 3X3
+  # Relu activation means negative values go away 
+  # Input shape on the input, 1 is using single byte for color as images are grayscale
+  # Take a look at input shape and output shape , no batch_size so None - (batch_size, height, width, depth)
+  tf.keras.layers.Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),
+
+  # Max pooling as we will take maximum value which is a 2X2 poll so wvery 4 pixels go to 1
+  tf.keras.layers.MaxPooling2D(2, 2),
+
+  # Another layer
+  tf.keras.layers.Conv2D(64, (3,3), activation='relu'),
+  tf.keras.layers.MaxPooling2D(2,2),
+
+  # Converts the input to 1D set instead of the square we saw earlier
+  tf.keras.layers.Flatten(),
+
+  # Adds a layer of neurons
+  tf.keras.layers.Dense(128, activation='relu'),
+
+  # The last layers have specific number of neurons, ask me why! :)
+  # Softmax helps you take the largest value and convert it to 1, again is it max pool? No? Then ask.
+ 
+  tf.keras.layers.Dense(10, activation='softmax')
+])
+
+```
+
+Now once we have built our layer, let's try to understand it one by one.
+We have already seen in brief about Sequential(), let's now dive into the layers. The module `tf.keras.layers.Layer` has different classes defined for all different kinds of models some of which are also listed above. 
+
+- In the first layer `Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),` refers to class [Conv2D](https://www.tensorflow.org/api_docs/python/tf/keras/layers/Conv2D). This layers creates a conv kernel to convolve with input to produce tensors. Activation function needs to be defined here and also if this layer is being used as the first layer in this model as shown in this example it is important to include `input_shape` as in `input_shape = (128, 128, 3)` for an image that is 128 X 128 pixel wide with three channels mainly RGB or use 1if it is a grey scale image.
