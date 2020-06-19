@@ -71,7 +71,7 @@ model = tf.keras.models.Sequential([
   # Take a look at input shape and output shape , no batch_size so None - (batch_size, height, width, depth)
   tf.keras.layers.Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),
 
-  # Max pooling as we will take maximum value which is a 2X2 poll so wvery 4 pixels go to 1
+  # Max pooling as we will take maximum value which is a 2X2 poll so every 4 pixels go to 1
   tf.keras.layers.MaxPooling2D(2, 2),
 
   # Another layer
@@ -95,4 +95,13 @@ model = tf.keras.models.Sequential([
 Now once we have built our layer, let's try to understand it one by one.
 We have already seen in brief about Sequential(), let's now dive into the layers. The module `tf.keras.layers.Layer` has different classes defined for all different kinds of models some of which are also listed above. 
 
-- In the first layer `Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),` refers to class [Conv2D](https://www.tensorflow.org/api_docs/python/tf/keras/layers/Conv2D). This layers creates a conv kernel to convolve with input to produce tensors. Activation function needs to be defined here and also if this layer is being used as the first layer in this model as shown in this example it is important to include `input_shape` as in `input_shape = (128, 128, 3)` for an image that is 128 X 128 pixel wide with three channels mainly RGB or use 1if it is a grey scale image.
+- In the first layer `Conv2D(64, (3,3), activation='relu', input_shape=(28, 28, 1)),` refers to class [Conv2D](https://www.tensorflow.org/api_docs/python/tf/keras/layers/Conv2D). 
+   - This layers creates a conv kernel to convolve with input to produce tensors. 
+   - Activation function needs to be defined here and also if this layer is being used as the first layer in this model as shown in this example it is important to include `input_shape` as in `input_shape = (128, 128, 3)` for an image that is 128 X 128 pixel wide with three channels mainly RGB or use 1if it is a grey scale image.
+   - Arguments here include 
+      - the filter size as 64 , which creates 64 filters to convolve over the input.
+      - the size of the kernel which is defined as (3, 3).
+      - activation is set to as `relu`, what ReLU activation in brief means that the output values from this activation function are positives as all values in the left of the number line are counted as `0`.
+      - the input_shape as defined above here is an grey scale image with size 28 X 28 pixels hence (28, 28, 1)
+      - other arguments which can be added are `strides`, `padding`, `use_bias` and many more based on the requirements.
+
