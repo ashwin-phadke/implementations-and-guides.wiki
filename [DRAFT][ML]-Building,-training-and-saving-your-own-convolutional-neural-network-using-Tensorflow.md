@@ -82,8 +82,7 @@ model = tf.keras.models.Sequential([
   tf.keras.layers.Dense(128, activation='relu'),
 
   # The last layers have specific number of neurons, ask me why! :)
-  # Softmax helps you take the largest value and convert it to 1, again is it max pool? No? Then ask.
- 
+
   tf.keras.layers.Dense(10, activation='softmax')
 ])
 
@@ -118,3 +117,6 @@ We have already seen in brief about Sequential(), let's now dive into the layers
 - The fourth layer `  tf.keras.layers.Dense(10, activation='softmax')` adds a single layer to your network which is densely or fully connected.
    - Each neuron declared here is connected to or recieves input from all neurons from previous layers hence the name as densely connected.
    - Dense implements the operation: output = activation(dot(input, kernel) + bias) where activation is the element-wise activation function passed as the activation argument, kernel is a weights matrix created by the layer, and bias is a bias vector created by the layer (only applicable if use_bias is True). - TFDocs
+   - The final layer is the layer that can be described here as output layer. The number `10` here is the number of classes that we are fed or the number of outputs that are to be observed.
+   - One needs to understand that the output is not however a one shot yes or no but a list of probabilities of all the classes wherein then the highest probability is the prediction done by the model.
+   - More importantly we are using the function `softmax` here which in simple words mean that the highest probability will be treated as 1 and all others as 0. This might sound somewhat like maxpool but these are two different concepts. Softmax function can also be loosely defined as the function that converts logits to probabilities that sum to 1
