@@ -3,7 +3,7 @@
 During a very recent [webinar](https://ashwin-phadke.github.io/talk/intro-to-deep-learning/) where I was a speaker for the topic `Deep learning with TensorFlow` I repeatedly was asked a question regarding how would one really define their own layers, parameter and how they work so as to watch it do the magic while showing them some notebooks that had parameters to the layers that we regularly use. This prompted me to write a blog explaining layers and their parameters.
 
 
-### Tensorflow Layers
+### Building Tensorflow Layers
 
 The `tf.keras.layers.Layer` or also written as `tf.compat.v1.keras.layers.Layer` gives you easy and effective access to start writing your own layers in building the desired convolutional neural network. 
 Keras backend is well integrated with TensorFlow giving you ease of coding your layers at a high level understanding and handles a ot of code that you would otherwise would've written.
