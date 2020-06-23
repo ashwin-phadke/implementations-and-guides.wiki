@@ -130,6 +130,9 @@ We took a look at a higher level understanding of various TensorFlow layers, wha
 References : 
 
 [1] Tensorflow documentation - https://www.tensorflow.org/api_docs/python/tf
+
 [2] Softmax function simpplified - https://towardsdatascience.com/softmax-function-simplified-714068bf8156
+
 [3] Wikipedia
+
 [4] Coursera - Tensorflow lectures
