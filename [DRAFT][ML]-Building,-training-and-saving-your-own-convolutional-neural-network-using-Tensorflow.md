@@ -119,4 +119,17 @@ We have already seen in brief about Sequential(), let's now dive into the layers
    - Dense implements the operation: output = activation(dot(input, kernel) + bias) where activation is the element-wise activation function passed as the activation argument, kernel is a weights matrix created by the layer, and bias is a bias vector created by the layer (only applicable if use_bias is True). - TFDocs
    - The final layer is the layer that can be described here as output layer. The number `10` here is the number of classes that we are fed or the number of outputs that are to be observed.
    - One needs to understand that the output is not however a one shot yes or no but a list of probabilities of all the classes wherein then the highest probability is the prediction done by the model.
-   - More importantly we are using the function `softmax` here which in simple words mean that the highest probability will be treated as 1 and all others as 0. This might sound somewhat like maxpool but these are two different concepts. Softmax function can also be loosely defined as the function that converts logits to probabilities that sum to 1
+   - More importantly we are using the function `softmax` here which in simple words mean that the highest probability will be treated as 1 and all others as 0. This might sound somewhat like maxpool but these are two different concepts. Softmax function can also be loosely defined as the function that converts logits to probabilities that sum to 1. In short if the result of  classes is like [0.1, 0.4, 0.5] then the Softmax will return [0, 0, 1] . Known use-cases of softmax regression are in discriminative models such as Cross-Entropy and Noise Contrastive Estimation.
+
+We took a look at a higher level understanding of various TensorFlow layers, what do they mean and what to their arguments mean in brief. You can start building your own model from scratch(well let's say just calling classes and functions :) ) and test them out by tuning various parameters mentioned and from the function definitions too and maybe you'll soon have a best performing model in your profile. Happy coding!
+
+[Code for reference](https://colab.research.google.com/drive/11dXFxMvuSdqhc2a63tvzJBcZ2IB4ESVL#scrollTo=PqNIM4OAkAZ1) | 
+[GitHub](https://github.com/ashwin-phadke) | 
+[Website](https://ashwin-phadke.github.io) |
+
+References : 
+
+[1] Tensorflow documentation - https://www.tensorflow.org/api_docs/python/tf
+[2] Softmax function simpplified - https://towardsdatascience.com/softmax-function-simplified-714068bf8156
+[3] Wikipedia
+[4] Coursera - Tensorflow lectures
