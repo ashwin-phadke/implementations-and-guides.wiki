@@ -121,6 +121,12 @@ We have already seen in brief about Sequential(), let's now dive into the layers
    - One needs to understand that the output is not however a one shot yes or no but a list of probabilities of all the classes wherein then the highest probability is the prediction done by the model.
    - More importantly we are using the function `softmax` here which in simple words mean that the highest probability will be treated as 1 and all others as 0. This might sound somewhat like maxpool but these are two different concepts. Softmax function can also be loosely defined as the function that converts logits to probabilities that sum to 1. In short if the result of  classes is like [0.1, 0.4, 0.5] then the Softmax will return [0, 0, 1] . Known use-cases of softmax regression are in discriminative models such as Cross-Entropy and Noise Contrastive Estimation.
 
+
+Writing your own layers becomes more important when you want to build a fully custom solution which otherwise cannot be achieved using transfer learning(although being an decent method if you want a prototype). This helps you understand the tool you are using here TensorFlow and also get an understanding of how SoTA neural netwrks work and what do those layers mean or how the authors reached to those specific parameter values. We have networks ranging from 20 layers to more than a 100 with huge complexity which we aim to ease here by understanding the design process.
+
+I would also suggest going through the Tensorflow documentation extensively as they are a offiial resource of class and functions available in the TensorFlow API with a very good description of every parameter in detail.
+
+### In a jiffy
 We took a look at a higher level understanding of various TensorFlow layers, what do they mean and what do their arguments mean in brief. You can start building your own model from scratch(well let's say just calling classes and functions :) ) and test them out by tuning various parameters mentioned and from the function definitions too and maybe you'll soon have a best performing model in your profile. Happy coding!
 
 [Code for reference](https://colab.research.google.com/drive/11dXFxMvuSdqhc2a63tvzJBcZ2IB4ESVL#scrollTo=PqNIM4OAkAZ1) | 
@@ -135,4 +141,5 @@ References :
 
 [3] Wikipedia
 
-[4] Coursera - Tensorflow lectures
+[4] Coursera - Tensorflow lectures by Laurence Moroney
+
