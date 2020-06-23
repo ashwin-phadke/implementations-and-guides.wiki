@@ -1,6 +1,6 @@
 ### Background 
 
-During a very recent webinar where I was a speaker for the topic Deep learning with TensorFlow I repeatedly was asked a question regarding how would one really define their own layers, parameter and how they work so as to watch it do the magic while showing them some notebooks that had tuned parameters to the layers that we regularly use. This prompted me to write a blog explaining layers and their parameters.
+During a very recent [webinar](https://ashwin-phadke.github.io/talk/intro-to-deep-learning/) where I was a speaker for the topic `Deep learning with TensorFlow` I repeatedly was asked a question regarding how would one really define their own layers, parameter and how they work so as to watch it do the magic while showing them some notebooks that had parameters to the layers that we regularly use. This prompted me to write a blog explaining layers and their parameters.
 
 
 ### Tensorflow Layers
@@ -101,10 +101,10 @@ We have already seen in brief about Sequential(), let's now dive into the layers
       - the input_shape as defined above here is an grey scale image with size 28 X 28 pixels hence (28, 28, 1). Input shape can be defined as `(batch_size, rows, cols, channels)` to understand order and meaning of the parameters.
       - other arguments which can be added are `strides`, `padding`, `use_bias` and many more based on the requirements.
 
-- The second layer `tf.keras.layers.MaxPooling2D(2, 2),` is a maxpooling layer for which more infor can be found [here](https://www.tensorflow.org/api_docs/python/tf/keras/layers/MaxPool2D).
+- The second layer `tf.keras.layers.MaxPooling2D(2, 2),` is a maxpooling layer for which more information can be found [here](https://www.tensorflow.org/api_docs/python/tf/keras/layers/MaxPool2D).
    - This layers creates a max pooling operation for 2D spatial data.
    - Arguments here include : 
-      - MaxPooling is used to downsample the data or the input to it by taking the maximum value from the window defined by `pool_size` which here is (2, 2).
+      - MaxPooling is used to down-sample the data or the input to it by taking the maximum value from the window defined by `pool_size` which here is (2, 2).
       - The window is shifted by strides which are values by which we define by how many pixels our window moves ahead through the input representations.
       - If padding is defined as `same` the output shape becomes `output shape = input_shape / strides` and `output shape = (input_shape - pool_size + 1) / strides)` when padding size is defined as `valid`.
       - This returns 4D tensor representing maximum pooled values.  
@@ -115,13 +115,13 @@ We have already seen in brief about Sequential(), let's now dive into the layers
       In this case the input is 28X28X3 with 64 filter which makes the output of the Flatten layer to `64X28X28 = 50176` as a 1D vector instead of multi-dimension as in previous layers.
 
 - The fourth layer `  tf.keras.layers.Dense(10, activation='softmax')` adds a single layer to your network which is densely or fully connected.
-   - Each neuron declared here is connected to or recieves input from all neurons from previous layers hence the name as densely connected.
+   - Each neuron declared here is connected to or receives input from all neurons from previous layers hence the name as densely connected.
    - Dense implements the operation: output = activation(dot(input, kernel) + bias) where activation is the element-wise activation function passed as the activation argument, kernel is a weights matrix created by the layer, and bias is a bias vector created by the layer (only applicable if use_bias is True). - TFDocs
    - The final layer is the layer that can be described here as output layer. The number `10` here is the number of classes that we are fed or the number of outputs that are to be observed.
    - One needs to understand that the output is not however a one shot yes or no but a list of probabilities of all the classes wherein then the highest probability is the prediction done by the model.
    - More importantly we are using the function `softmax` here which in simple words mean that the highest probability will be treated as 1 and all others as 0. This might sound somewhat like maxpool but these are two different concepts. Softmax function can also be loosely defined as the function that converts logits to probabilities that sum to 1. In short if the result of  classes is like [0.1, 0.4, 0.5] then the Softmax will return [0, 0, 1] . Known use-cases of softmax regression are in discriminative models such as Cross-Entropy and Noise Contrastive Estimation.
 
-We took a look at a higher level understanding of various TensorFlow layers, what do they mean and what to their arguments mean in brief. You can start building your own model from scratch(well let's say just calling classes and functions :) ) and test them out by tuning various parameters mentioned and from the function definitions too and maybe you'll soon have a best performing model in your profile. Happy coding!
+We took a look at a higher level understanding of various TensorFlow layers, what do they mean and what do their arguments mean in brief. You can start building your own model from scratch(well let's say just calling classes and functions :) ) and test them out by tuning various parameters mentioned and from the function definitions too and maybe you'll soon have a best performing model in your profile. Happy coding!
 
 [Code for reference](https://colab.research.google.com/drive/11dXFxMvuSdqhc2a63tvzJBcZ2IB4ESVL#scrollTo=PqNIM4OAkAZ1) | 
 [GitHub](https://github.com/ashwin-phadke) | 
