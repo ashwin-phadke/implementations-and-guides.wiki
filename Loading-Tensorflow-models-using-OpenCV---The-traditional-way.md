@@ -27,7 +27,7 @@ The result of training a model using Tensorflow is a binary file with extension 
 Once you have the `.pb` file you will also need a `.pbtxt` file which is an extra configuration file required which you can find [here](https://github.com/opencv/opencv_extra/tree/master/testdata/dnn) for many pretrained models and below you can find a good list from the OpenCV wiki to help you get started faster.
 
 | Model Version  |  Version   |   Weights(.pb)   |   prototxt(.pbtxt)    |
-|:---|---:|---:|---:|---:|
+|----------|:-------------:|------:|-----:|
 |MobileNet-SSD v1 | 2017\_11\_17 | [weights](http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_2017_11_17.tar.gz) | [config](https://github.com/opencv/opencv_extra/blob/master/testdata/dnn/ssd_mobilenet_v1_coco_2017_11_17.pbtxt) 
 |MobileNet-SSD v1 PPN |2018\_07\_03| [weights](http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_ppn_shared_box_predictor_300x300_coco14_sync_2018_07_03.tar.gz) |[config](https://github.com/opencv/opencv_extra/blob/master/testdata/dnn/ssd_mobilenet_v1_ppn_coco.pbtxt) 
 |MobileNet-SSD v2| 2018\_03\_29 |[weights](http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v2_coco_2018_03_29.tar.gz) |[config](https://github.com/opencv/opencv_extra/blob/master/testdata/dnn/ssd_mobilenet_v2_coco_2018_03_29.pbtxt)|
