@@ -5,4 +5,5 @@ Activation functions can be driving elements to the peroformance of your neural 
 
 ### Activation function
 
->>> In artificial neural networks, the activation function of a node defines the output of that node given an input or set of inputs.
+> In artificial neural networks, the activation function of a node defines the output of that node given an input or set of inputs.
+
